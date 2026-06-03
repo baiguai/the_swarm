@@ -1,0 +1,1 @@
+%~dp0..\..\java\bin\java.exe -jar TheSwarm.jar

@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="542"
+   height="188"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.48.4 r9939"
+   sodipodi:docname="Menu.svg"
+   inkscape:export-filename="Z:\MyDocuments\Development\Games\Java\TheSwarm.01\Compiled\Assets\Images\Menu.png"
+   inkscape:export-xdpi="90"
+   inkscape:export-ydpi="90">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#000000"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.5726579"
+     inkscape:cx="270"
+     inkscape:cy="110"
+     inkscape:document-units="px"
+     inkscape:current-layer="svg2"
+     showgrid="false"
+     borderlayer="true"
+     inkscape:showpageshadow="false"
+     inkscape:window-width="1600"
+     inkscape:window-height="847"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     inkscape:snap-global="true"
+     showborder="true" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="Border"
+     transform="translate(0,-32)" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer5"
+     inkscape:label="Shield"
+     transform="translate(0,-32)">
+    <image
+       y="191.11948"
+       x="30.599783"
+       id="image4526"
+       xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAKCAYAAABi8KSDAAAABHNCSVQICAgIfAhkiAAAAOtJREFU GJV10LFOwlAYxfH/dwO1xSZqWxnUTsahk5MmOhkHn4BXcDYkPgAvwAv4Eo4+h6NuhFSCaIIRoWJz PwfIDdpwtpPzm45wcabEEYiyPgL9F2oYgdNjuLleAxU6XcgH1AAwhroq4XjCRjF3rGj4TLZCShGA JQaCr4L0KWf7dezwKN2ll6WUy+4wCif5I7cPd8TTD4ZhTKfVppeljjgsavn0GtxnVyiCUcu31DHW VrGK4Tk55K2MUFmcM4ybWDFVPNv06R/tMzpI3DgNA+aBV8U/vsf7XgKrd8vfE4XLcyXaAfm3rEYV 8gG/vORF4jr1t5cAAAAASUVORK5CYII= "
+       height="10"
+       width="11" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="Berserker"
+     transform="translate(0,-32)">
+    <g
+       id="g4015"
+       transform="translate(-221.5287,73.874679)">
+      <g
+         id="g3863-0"
+         transform="translate(210.53056,38.25298)">
+        <path
+           style="fill:#ffff32;fill-opacity:1;stroke:none"
+           d="m 44.594589,44.28839 1.01031,0 0,1.00444 2.989811,0 0,-1.00444 1.010309,0 0,2.01474 -5.01043,0 0,-2.01474"
+           id="path3859-9"
+           inkscape:connector-curvature="0" />
+        <rect
+           style="fill:#ffff32;fill-opacity:1;stroke:none"
+           id="rect3861-48"
+           width="1.010309"
+           height="1.0161901"
+           x="46.591713"
+           y="47.284069" />
+      </g>
+      <path
+         d="m 264.11361,84.043228 c 0,3.59145 -2.90349,6.502895 -6.48513,6.502895 -3.58164,0 -6.48513,-2.911445 -6.48513,-6.502895 0,-3.59145 2.90349,-6.502895 6.48513,-6.502895 3.58164,0 6.48513,2.911445 6.48513,6.502895 z"
+         sodipodi:ry="6.5028949"
+         sodipodi:rx="6.4851298"
+         sodipodi:cy="84.043228"
+         sodipodi:cx="257.62848"
+         id="path4013"
+         style="fill:none;stroke:#5a5a5a;stroke-opacity:1"
+         sodipodi:type="arc" />
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Enemy"
+     transform="translate(0,-32)" />
+  <g
+     id="g4044"
+     transform="translate(20.999984,-32.500008)">
+    <g
+       transform="translate(-32,12)"
+       id="g3863">
+      <path
+         style="fill:#ffff32;fill-opacity:1;stroke:none"
+         d="m 44.594589,44.28839 1.01031,0 0,1.00444 2.989811,0 0,-1.00444 1.010309,0 0,2.01474 -5.01043,0 0,-2.01474"
+         id="path3859"
+         inkscape:connector-curvature="0" />
+      <rect
+         style="fill:#ffff32;fill-opacity:1;stroke:none"
+         id="rect3861"
+         width="1.010309"
+         height="1.0161901"
+         x="46.591713"
+         y="47.284069" />
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="DiveBomb"
+     transform="translate(0,-32)">
+    <g
+       id="g4082"
+       transform="translate(0.9999838,-23.505615)">
+      <g
+         id="g3863-1"
+         transform="translate(3.993269,100.61133)">
+        <path
+           style="fill:#ffff32;fill-opacity:1;stroke:none"
+           d="m 44.594589,44.28839 1.01031,0 0,1.00444 2.989811,0 0,-1.00444 1.010309,0 0,2.01474 -5.01043,0 0,-2.01474"
+           id="path3859-7"
+           inkscape:connector-curvature="0" />
+        <rect
+           style="fill:#ffff32;fill-opacity:1;stroke:none"
+           id="rect3861-4"
+           width="1.010309"
+           height="1.0161901"
+           x="46.591713"
+           y="47.284069" />
+      </g>
+      <rect
+         y="144.90602"
+         x="50.586185"
+         height="0.99497902"
+         width="0.99497902"
+         id="rect3892"
+         style="fill:#a00000;fill-opacity:1;stroke:none" />
+      <rect
+         style="fill:#a00000;fill-opacity:1;stroke:none"
+         id="rect3894"
+         width="0.99497902"
+         height="0.99497902"
+         x="45.575748"
+         y="140.89056" />
+      <rect
+         y="136.92348"
+         x="39.595249"
+         height="0.99497902"
+         width="0.99497902"
+         id="rect3896"
+         style="fill:#a00000;fill-opacity:1;stroke:none" />
+      <rect
+         style="fill:#960000;fill-opacity:1;stroke:none"
+         id="rect3898"
+         width="0.99497902"
+         height="0.99497902"
+         x="32.591999"
+         y="132.92165" />
+      <rect
+         y="128.91774"
+         x="26.599796"
+         height="0.99497902"
+         width="0.99497902"
+         id="rect3900"
+         style="fill:#900000;fill-opacity:1;stroke:none" />
+      <rect
+         style="fill:#8b0000;fill-opacity:1;stroke:none"
+         id="rect3902"
+         width="0.99497902"
+         height="0.99497902"
+         x="21.603703"
+         y="125.91773" />
+      <rect
+         y="121.91703"
+         x="17.59808"
+         height="0.99497902"
+         width="0.99497902"
+         id="rect3904"
+         style="fill:#860000;fill-opacity:1;stroke:none" />
+      <rect
+         style="fill:#800000;fill-opacity:1;stroke:none"
+         id="rect3906"
+         width="0.99497902"
+         height="0.99497902"
+         x="14.596531"
+         y="117.91889" />
+      <rect
+         y="113.91953"
+         x="12.599293"
+         height="0.99497902"
+         width="0.99497902"
+         id="rect3908"
+         style="fill:#7a0000;fill-opacity:1;stroke:none" />
+      <rect
+         style="fill:#740000;fill-opacity:1;stroke:none"
+         id="rect3910"
+         width="0.99497902"
+         height="0.99497902"
+         x="11.599293"
+         y="110.91953" />
+      <rect
+         y="106.92161"
+         x="11.595478"
+         height="0.99497902"
+         width="0.99497902"
+         id="rect3912"
+         style="fill:#6e0000;fill-opacity:1;stroke:none" />
+      <rect
+         style="fill:#680000;fill-opacity:1;stroke:none"
+         id="rect3914"
+         width="0.99497902"
+         height="0.99497902"
+         x="12.593296"
+         y="102.91922" />
+      <rect
+         y="98.921524"
+         x="14.600323"
+         height="0.99497902"
+         width="0.99497902"
+         id="rect3916"
+         style="fill:#620000;fill-opacity:1;stroke:none" />
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer6"
+     inkscape:label="Text"
+     transform="translate(0,-32)" />
+  <text
+     xml:space="preserve"
+     style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+     x="65.797859"
+     y="30.794319"
+     id="text4028"
+     sodipodi:linespacing="125%"><tspan
+       sodipodi:role="line"
+       id="tspan4030"
+       x="65.797859"
+       y="30.794319"
+       style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ">fighter</tspan></text>
+  <text
+     sodipodi:linespacing="125%"
+     id="text4049"
+     y="73.410942"
+     x="65.797859"
+     style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+     xml:space="preserve"><tspan
+       style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ"
+       y="73.410942"
+       x="65.797859"
+       id="tspan4051"
+       sodipodi:role="line">Kamikaze</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+     x="65.797859"
+     y="130.91791"
+     id="text4053"
+     sodipodi:linespacing="125%"><tspan
+       sodipodi:role="line"
+       id="tspan4055"
+       x="65.797859"
+       y="130.91791"
+       style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ">berserker</tspan></text>
+  <text
+     sodipodi:linespacing="125%"
+     id="text4529"
+     y="169.11948"
+     x="65.797859"
+     style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+     xml:space="preserve"><tspan
+       style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ"
+       y="169.11948"
+       x="65.797859"
+       id="tspan4531"
+       sodipodi:role="line">shield</tspan></text>
+  <g
+     id="g4590"
+     transform="translate(22.999984,-46.205683)">
+    <text
+       xml:space="preserve"
+       style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="250.39264"
+       y="77"
+       id="text4529-9"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4531-4"
+         x="250.39264"
+         y="77"
+         style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ">Left: </tspan></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text4558"
+       y="77"
+       x="349.61688"
+       style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       xml:space="preserve"><tspan
+         style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ"
+         y="77"
+         x="349.61688"
+         id="tspan4560"
+         sodipodi:role="line">Left arrow </tspan></text>
+  </g>
+  <g
+     id="g4596"
+     transform="translate(22.999984,-44.552767)">
+    <text
+       sodipodi:linespacing="125%"
+       id="text4554"
+       y="103.01212"
+       x="250.39264"
+       style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       xml:space="preserve"><tspan
+         style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ"
+         y="103.01212"
+         x="250.39264"
+         id="tspan4556"
+         sodipodi:role="line">right:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="349.61688"
+       y="103.01212"
+       id="text4562"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4564"
+         x="349.61688"
+         y="103.01212"
+         style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ">right arrow </tspan></text>
+  </g>
+  <g
+     id="g4602"
+     transform="translate(22.999984,-46.039255)">
+    <text
+       xml:space="preserve"
+       style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="250.39264"
+       y="132.16364"
+       id="text4566"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4568"
+         x="250.39264"
+         y="132.16364"
+         style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ">shoot:</tspan></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text4570"
+       y="132.16364"
+       x="349.61688"
+       style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       xml:space="preserve"><tspan
+         style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ"
+         y="132.16364"
+         x="349.61688"
+         id="tspan4572"
+         sodipodi:role="line">z key </tspan></text>
+  </g>
+  <g
+     id="g4608"
+     transform="translate(22.999984,-47.07725)">
+    <text
+       sodipodi:linespacing="125%"
+       id="text4574"
+       y="160.86667"
+       x="250.39264"
+       style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       xml:space="preserve"><tspan
+         style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ"
+         y="160.86667"
+         x="250.39264"
+         id="tspan4576"
+         sodipodi:role="line">pause:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="349.61688"
+       y="160.86667"
+       id="text4578"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4580"
+         x="349.61688"
+         y="160.86667"
+         style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ">p key </tspan></text>
+  </g>
+  <g
+     id="g4614"
+     transform="translate(22.999984,-45.87282)">
+    <text
+       xml:space="preserve"
+       style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="250.39264"
+       y="187.32727"
+       id="text4582"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4584"
+         x="250.39264"
+         y="187.32727"
+         style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ">menu:</tspan></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text4586"
+       y="187.32727"
+       x="349.61688"
+       style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       xml:space="preserve"><tspan
+         style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ"
+         y="187.32727"
+         x="349.61688"
+         id="tspan4588"
+         sodipodi:role="line">m key </tspan></text>
+  </g>
+  <g
+     id="g3173"
+     transform="translate(22.999984,-18.207787)">
+    <text
+       sodipodi:linespacing="125%"
+       id="text3175"
+       y="187.32727"
+       x="250.39264"
+       style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       xml:space="preserve"><tspan
+         style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ"
+         y="187.32727"
+         x="250.39264"
+         id="tspan3177"
+         sodipodi:role="line">start:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="349.61688"
+       y="187.32727"
+       id="text3179"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3181"
+         x="349.61688"
+         y="187.32727"
+         style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;font-family:Virtual DJ;-inkscape-font-specification:Virtual DJ">s key </tspan></text>
+  </g>
+  <rect
+     style="fill:none;stroke:#ffffff;stroke-width:0.9222126;stroke-opacity:0.13756612"
+     id="rect3232"
+     width="540.07782"
+     height="187.07779"
+     x="0.96109009"
+     y="0.46110535" />
+</svg>

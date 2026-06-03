@@ -1,0 +1,182 @@
+SplineFontDB: 3.0
+FontName: StarBlock
+FullName: StarBlock
+FamilyName: StarBlock
+Weight: Regular
+Copyright: Copyright (c) 2015, Anonymous
+UComments: "2015-4-10: Created with FontForge (http://fontforge.org)"
+Version: 001.000
+ItalicAngle: 0
+UnderlinePosition: -102
+UnderlineWidth: 51
+Ascent: 819
+Descent: 205
+InvalidEm: 0
+LayerCount: 2
+Layer: 0 0 "Back" 1
+Layer: 1 0 "Fore" 0
+XUID: [1021 659 284522434 20718]
+StyleMap: 0x0000
+FSType: 0
+OS2Version: 0
+OS2_WeightWidthSlopeOnly: 0
+OS2_UseTypoMetrics: 1
+CreationTime: 1428697676
+ModificationTime: 1428948332
+OS2TypoAscent: 0
+OS2TypoAOffset: 1
+OS2TypoDescent: 0
+OS2TypoDOffset: 1
+OS2TypoLinegap: 92
+OS2WinAscent: 0
+OS2WinAOffset: 1
+OS2WinDescent: 0
+OS2WinDOffset: 1
+HheadAscent: 0
+HheadAOffset: 1
+HheadDescent: 0
+HheadDOffset: 1
+OS2Vendor: 'PfEd'
+MarkAttachClasses: 1
+DEI: 91125
+Encoding: ISO8859-1
+UnicodeInterp: none
+NameList: AGL For New Fonts
+DisplaySize: -48
+AntiAlias: 1
+FitToEm: 0
+WinInfo: 0 32 16
+BeginPrivate: 0
+EndPrivate
+Grid
+360 -717 m 1024
+EndSplineSet
+BeginChars: 256 4
+
+StartChar: A
+Encoding: 65 65 0
+Width: 1098
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Back
+Fore
+SplineSet
+0 819 m 1
+ 1078 819 l 1
+ 1078 -5 l 1
+ 697 -5 l 1
+ 697 375 l 1
+ 380 375 l 1
+ 380 -5 l 1
+ 0 -5 l 1
+ 0 819 l 1
+380 629 m 1
+ 380 565 l 1
+ 697 565 l 1
+ 697 629 l 1
+ 380 629 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: a
+Encoding: 97 97 1
+Width: 1098
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Back
+Fore
+SplineSet
+0 819 m 1
+ 1078 819 l 1
+ 1078 -5 l 1
+ 697 -5 l 1
+ 697 375 l 1
+ 380 375 l 1
+ 380 -5 l 1
+ 0 -5 l 1
+ 0 819 l 1
+380 629 m 1
+ 380 565 l 1
+ 697 565 l 1
+ 697 629 l 1
+ 380 629 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: B
+Encoding: 66 66 2
+Width: 906
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Back
+Fore
+SplineSet
+0 819 m 1
+ 887 819 l 1
+ 887 618 l 1
+ 887 565 l 1
+ 887 439 l 1
+ 757 439 l 1
+ 757 375 l 1
+ 887 375 l 1
+ 887 249 l 1
+ 887 188 l 1
+ 887 -5 l 1
+ 0 -5 l 1
+ 0 819 l 1
+380 565 m 1
+ 380 502 l 1
+ 634 502 l 1
+ 634 565 l 1
+ 380 565 l 1
+380 312 m 1
+ 380 249 l 1
+ 634 249 l 1
+ 634 312 l 1
+ 380 312 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: b
+Encoding: 98 98 3
+Width: 906
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Back
+Fore
+SplineSet
+0 819 m 1
+ 887 819 l 1
+ 887 618 l 1
+ 887 565 l 1
+ 887 439 l 1
+ 757 439 l 1
+ 757 375 l 1
+ 887 375 l 1
+ 887 249 l 1
+ 887 188 l 1
+ 887 -5 l 1
+ 0 -5 l 1
+ 0 819 l 1
+380 565 m 1
+ 380 502 l 1
+ 634 502 l 1
+ 634 565 l 1
+ 380 565 l 1
+380 312 m 1
+ 380 249 l 1
+ 634 249 l 1
+ 634 312 l 1
+ 380 312 l 1
+EndSplineSet
+Validated: 1
+EndChar
+EndChars
+EndSplineFont
